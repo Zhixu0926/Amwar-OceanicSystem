@@ -1,13 +1,13 @@
 # Amwar 远洋系统 (Amwar Oceanic System)
 
-![Minecraft](https://img.shields.io/badge/Minecraft-1.20%2B-blue?style=flat-square)
+![Minecraft](https://img.shields.io/badge/Minecraft-26.2%2B-blue?style=flat-square)
 ![Towny](https://img.shields.io/badge/Depend-Towny-green?style=flat-square)
 ![Slimefun](https://img.shields.io/badge/Depend-Slimefun-orange?style=flat-square)
 ![License](https://img.shields.io/badge/License-GPL--3.0%20or%20MIT-lightgrey?style=flat-square)
 
 **Amwar 远洋系统** 是一个专为 Minecraft 服务器设计的大型综合性海洋玩法插件。本插件深度融合了 **Towny（城镇系统）** 与 **Slimefun（粘液科技）**，引入了拟真的船只调度、海上跑商、委托运输、战舰组装以及深度定制的海战系统，旨在为玩家提供沉浸式的远洋经济与军事体验。
 
-## 📌 核心特性 (Features)
+##  玩法核心
 
 ### 1. 远洋经济系统 (Oceanic Economy)
 *   **海上跑商**：接取短/中/远程跑商任务，需支付押金。交付后退还押金并获取高额报酬。支持城主设置税务。
@@ -38,7 +38,7 @@
 
 ---
 
-## 🛠️ 开发者指南 (Developer Guide)
+##  开发
 
 本项目采用面向对象与模块化设计，建议代码结构如下：
 
